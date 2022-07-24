@@ -9,7 +9,7 @@ To Use the "Widget" in ioBroker VIS you need to do the following:
 * copy the complete code into the HTML of the HTML-Widget
 
 
-## Use as a Test
+## Use as a Test (Without Endpoints)
 If you want to just test it, then change the Values in variable _flowValues_. Then comment the lines 266 to 294 in function getServerValues()
 ```javascript
         function getServerValues(){
