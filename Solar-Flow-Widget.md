@@ -1,5 +1,7 @@
 The Solar Flow Widget is a first try to give the possibility to have a Visualization of Current-Flows. It can be used for example in an HTML-Widget in ioBroker VIS.
 
+![solFlowWidget](https://www.photovoltaikforum.com/core/attachment/244127-solar-widget-gif/)
+
 The "Widget" is currently sperated in three Parts.
 
 ## CSS-Section
